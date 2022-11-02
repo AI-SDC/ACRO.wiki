@@ -7,6 +7,9 @@ https://github.com/eurostat/ACRO
 
 ## PyPI
 
+[![PyPI package](https://img.shields.io/pypi/v/acro.svg)](https://pypi.org/project/acro)
+[![Python versions](https://img.shields.io/pypi/pyversions/acro.svg)](https://pypi.org/project/acro)
+
 ACRO can be installed via [PyPI](https://pypi.org/project/acro/).
 If installed in this way, the data files and example notebooks will need to be copied from the repository.
 
