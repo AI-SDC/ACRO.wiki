@@ -5,6 +5,8 @@ This project builds on work done by UWE on behalf of Eurostat.
 The Stata prototype developed during that project can be found here: 
 https://github.com/eurostat/ACRO
 
+*******************************************************************************
+
 ## PyPI
 
 [![PyPI package](https://img.shields.io/pypi/v/acro.svg)](https://pypi.org/project/acro)
