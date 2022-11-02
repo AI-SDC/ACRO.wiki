@@ -44,6 +44,8 @@ Contributions to this repository are very welcome. If you are interested in cont
 
 ### Style Guide
 
+Python code should be linted with [pylint](https://pypi.org/project/pylint/).
+
 A [pre-commit](https://pre-commit.com) configuration [file](../tree/main/.pre-commit-config.yaml) is provided to automatically:
 * Trim trailing whitespace and fix line endings;
 * Check for spelling errors;
