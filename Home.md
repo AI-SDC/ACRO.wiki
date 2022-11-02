@@ -37,3 +37,37 @@ See the example notebooks for:
 ## Documentation
 
 The github-pages contains pre-built [documentation](https://ai-sdc.github.io/ACRO/).
+
+## Contributing
+
+Contributions to this repository are very welcome. If you are interested in contributing, feel free to contact us or create an issue in the [issue tracking system](https://github.com/AI-SDC/ACRO/issues). Alternatively, you may [fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the project and submit a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork). All contributions must be made under the same license as the rest of the project: [MIT License](../blob/main/LICENSE).
+
+### Style Guide
+
+A [pre-commit](https://pre-commit.com) configuration [file](../tree/main/.pre-commit-config.yaml) is provided to automatically:
+* Trim trailing whitespace and fix line endings;
+* Check for spelling errors;
+* Check Yaml files;
+* Automatically remove unused Python imports with [pycln](https://github.com/hadialqattan/pycln);
+* Sort Python imports with [isort](https://github.com/PyCQA/isort);
+* Check Python with [flake8](https://github.com/pycqa/flake8);
+* Format Python with [black](https://github.com/psf/black);
+* Upgrade Python syntax with [pyupgrade](https://github.com/asottile/pyupgrade).
+
+Pre-commit can be setup as follows:
+
+```
+$ pip install pre-commit
+```
+
+Then to run on all files in the repository:
+
+```
+$ pre-commit run -a
+```
+
+To install as a hook that executes with every `git commit`:
+
+```
+$ pre-commit install
+```
