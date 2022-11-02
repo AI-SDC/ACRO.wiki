@@ -13,6 +13,7 @@ https://github.com/eurostat/ACRO
 [![Python versions](https://img.shields.io/pypi/pyversions/acro.svg)](https://pypi.org/project/acro)
 
 ACRO can be installed via [PyPI](https://pypi.org/project/acro/).
+
 If installed in this way, the example [notebooks](../tree/main/notebooks) and the [data](../tree/main/data) files used therein will need to be copied from the repository.
 
 ```
