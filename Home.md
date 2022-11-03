@@ -1,7 +1,5 @@
 ## Welcome to the ACRO wiki!
 
-This project builds on work done by UWE on behalf of Eurostat.
-
 Statistical agencies and other custodians of secure facilities such as Trusted
 Research Environments (TREs) routinely require the checking of research outputs
 for disclosure risk. This can be a time-consuming and costly task, requiring
@@ -25,6 +23,8 @@ functionality to:
     workflow.
 
 ![ACRO workflow and architecture schematic](https://github.com/AI-SDC/ACRO/blob/main/docs/overview.png))
+
+This project builds on work done by UWE on behalf of Eurostat.
 
 The Stata prototype developed during that project can be found here: 
 https://github.com/eurostat/ACRO
