@@ -2,6 +2,11 @@
 
 This project builds on work done by UWE on behalf of Eurostat.
 
+
+![ACRO workflow and architecture schematic](../tree/main/docs/overview.png)
+
+
+
 The Stata prototype developed during that project can be found here: 
 https://github.com/eurostat/ACRO
 
