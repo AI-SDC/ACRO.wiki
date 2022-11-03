@@ -2,8 +2,8 @@
 
 This project builds on work done by UWE on behalf of Eurostat.
 
+![ACRO workflow and architecture schematic](https://github.com/AI-SDC/ACRO/blob/main/docs/overview.png))
 
-![ACRO workflow and architecture schematic](../tree/main/docs/overview.png)
 
 
 
