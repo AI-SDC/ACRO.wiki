@@ -22,7 +22,7 @@ functionality to:
 *   produce simple summary documents TRE staff can use to streamline their
     workflow.
 
-![ACRO workflow and architecture schematic](https://github.com/AI-SDC/ACRO/blob/main/docs/overview.png))
+![ACRO workflow and architecture schematic](https://github.com/AI-SDC/ACRO/blob/main/docs/schematic.png))
 
 This project builds on work done by UWE on behalf of Eurostat.
 
