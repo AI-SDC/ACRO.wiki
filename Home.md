@@ -22,12 +22,9 @@ functionality to:
 *   produce simple summary documents TRE staff can use to streamline their
     workflow.
 
+For a brief introduction, see [Preen & Smith (2022)](https://doi.org/10.48550/arXiv.2212.02935)
+
 ![ACRO workflow and architecture schematic](https://github.com/AI-SDC/ACRO/blob/main/docs/schematic.png)
-
-This project builds on work done by UWE on behalf of Eurostat.
-
-The Stata prototype developed during that project can be found here: 
-https://github.com/eurostat/ACRO
 
 *******************************************************************************
 
