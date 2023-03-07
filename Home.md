@@ -28,7 +28,32 @@ For a brief introduction, see [Preen & Smith (2022)](https://doi.org/10.48550/ar
 
 *******************************************************************************
 
-## PyPI
+## Examples
+
+See the example notebooks for:
+* [Python](../blob/main/notebooks/test.ipynb)
+* [R](https://ai-sdc.github.io/ACRO/_static/test.nb.html)
+
+## Quick Start
+
+### Development
+
+Clone the repository and install the dependencies (safest in a virtual env):
+
+```
+$ git clone git@github.com:AI-SDC/ACRO.git
+$ cd ACRO
+$ pip install -r requirements.txt
+```
+
+Then to run the tests:
+
+```
+$ pip install pytest
+$ pytest .
+```
+
+### Installation / End-user
 
 [![PyPI package](https://img.shields.io/pypi/v/acro.svg)](https://pypi.org/project/acro)
 [![Python versions](https://img.shields.io/pypi/pyversions/acro.svg)](https://pypi.org/project/acro)
@@ -40,12 +65,6 @@ If installed in this way, the example [notebooks](../tree/main/notebooks) and th
 ```
 $ pip install acro
 ```
-
-## Examples
-
-See the example notebooks for:
-* [Python](../blob/main/notebooks/test.ipynb)
-* [R](https://ai-sdc.github.io/ACRO/_static/test.nb.html)
 
 ## Directory Structure
 
