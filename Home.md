@@ -61,7 +61,7 @@ The github-pages contains pre-built [documentation](https://ai-sdc.github.io/ACR
 
 ## Contributing
 
-Contributions to this repository are very welcome. If you are interested in contributing, feel free to contact us or create an issue in the [issue tracking system](https://github.com/AI-SDC/ACRO/issues). Alternatively, you may [fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the project and submit a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork). All contributions must be made under the same license as the rest of the project: [MIT License](../blob/main/LICENSE).
+Contributions to this repository are very welcome. If you are interested in contributing, feel free to contact us or create an issue in the [issue tracking system](https://github.com/AI-SDC/ACRO/issues). Alternatively, you may [fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the project and submit a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork). All contributions must be made under the same license as the rest of the project: [MIT License](../blob/main/LICENSE). New code should be accompanied with appropriate unit tests and documentation; a brief description of the changes made should be added to the top of `CHANGELOG.md`. If this is your first contribution to the repository, please also add your details to `CITATION.cff`. If you are introducing new imports, then these must also be added to `requirements.txt` (in root and docs folders) and `setup.py`. After creating a pull request, the continuous integration tools will automatically run the unit tests, apply the pre-commit checks listed below, and build and deploy the Sphinx documentation (when merged into the main branch.)
 
 ### Style Guide
 
@@ -77,17 +77,19 @@ A [pre-commit](https://pre-commit.com) configuration [file](../tree/main/.pre-co
 * Format Python with [black](https://github.com/psf/black);
 * Upgrade Python syntax with [pyupgrade](https://github.com/asottile/pyupgrade).
 
-Pre-commit can be setup as follows:
+Pre-commit can be setup locally as follows:
 
 ```
 $ pip install pre-commit
 ```
 
-Then to run on all files in the repository:
+Then to run on all files locally:
 
 ```
 $ pre-commit run -a
 ```
+
+Make any corrections as necessary and re-run before committing the fixes and then pushing.
 
 To install as a hook that executes with every `git commit`:
 
