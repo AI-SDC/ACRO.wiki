@@ -32,7 +32,10 @@ For a brief introduction, see [Preen & Smith (2022)](https://doi.org/10.48550/ar
 
 See the example notebooks for:
 * [Python](../blob/main/notebooks/test.ipynb)
+* [Python nursery dataset](../blob/main/notebooks/test-nursery.ipynb)
 * [R](https://ai-sdc.github.io/ACRO/_static/test.nb.html)
+* [R nursery dataset](https://ai-sdc.github.io/ACRO/_static/test-nursery.nb.html)
+
 
 ## Quick Start
 
