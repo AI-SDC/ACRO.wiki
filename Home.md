@@ -83,7 +83,7 @@ The github-pages contains pre-built [documentation](https://ai-sdc.github.io/ACR
 
 ## Training Materials
 
-For training videos about ACRO, see (https://drive.google.com/drive/folders/1z5zKuZdiNth0c7CLBt3vDEyhGwSIocw_)
+For training videos about ACRO, see [training videos](https://drive.google.com/drive/folders/1z5zKuZdiNth0c7CLBt3vDEyhGwSIocw_).
 
 ## Contributing
 
